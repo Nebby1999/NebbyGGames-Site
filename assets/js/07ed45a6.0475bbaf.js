@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunknebbyguerrerogames=self.webpackChunknebbyguerrerogames||[]).push([["1704"],{9384(e){e.exports=JSON.parse('{"metadata":{"permalink":"/NebbyGGames-Site/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

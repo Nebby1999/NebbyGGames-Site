@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunknebbyguerrerogames=self.webpackChunknebbyguerrerogames||[]).push([["3220"],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/NebbyGGames-Site/blog","blogTitle":"Blog","authorsListPath":"/NebbyGGames-Site/blog/authors"}')}}]);
