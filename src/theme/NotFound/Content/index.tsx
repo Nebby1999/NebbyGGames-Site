@@ -11,7 +11,7 @@ export default function NotFoundContent(): ReactNode {
       <img
         src={dizzyUrl}
         className={styles.image}
-        alt="Nebby looking dizzy"
+        alt="Art made by Wondapon"
       />
       <MarkdownContent />
     </main>
