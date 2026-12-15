@@ -45,9 +45,7 @@ My work on Hallowed Concepts became somewhat of a combination of my previous wor
 
 ### Hex Items
 
-<div className="doc_media">
 <ExpandableImage src="/docs/gif/HexItems.gif" alt="Hex Items" description='Hex Items from the 2nd Dev Diary'/>
-</div>
 
 During the development of Hallowed Concepts, Hallowed Items had different mechanics on how they worked, where they would start "Vexed", disabling other items to gain more stacks of the Hallowed item. To "Unvex" the Hallowed Item players needed to complete a random objective.
 This proved to be extremely complicated and unintuitive to most players. Balancing them was difficult as well since they where very rare. So we decided to change how they worked
@@ -66,9 +64,7 @@ Thankfully, the concepts of random objectives did not go to waste, as that idea 
 
 ### Quest System
 
-<div className="doc_media">
 <ExpandableImage src="/docs/img/CompulsionShrine.png" alt="Compulsion Shrine" description="The Shrine of Compulsions" width="50%" height="50%"/>
-</div>
 
 The quest system was already implemented by the time that Dream Toaster started working on the Hallowed Concepts DLC, they where tied to the previous system of "Hallowed Items" being vexed. One of the first things I did in the DLC was to refactor and rewrite the Quest system to be more open and fix networking/structural issues with it.
 
@@ -80,15 +76,11 @@ The key things I had to fix and rewrite where:
 
 Thanks to another team member who did an incredible work improving the initial networking setup I made for the quest system, the Compulsion Shrine ended up being one of the more memorable features from the DLC. Even if some of the quest concepts didnt make it thru.
 
-<div className="doc_media">
 <ExpandableImage src="/docs/gif/Polymorph.gif" alt="Polymorph Lemurian Quest" description="The player transforming into a Lemurian as one of the Compulsion Shrine Quests"/>
-</div>
 
 ### Soul Extraction
 
-<div className="doc_media">
 <ExpandableImage src="/docs/gif/SoulExtraction.gif" alt="Soul Extraction" description="Acolyte's ability to extract souls"/>
-</div>
 
 One of the first things i did on Hallowed Concepts was to refactor and rewrite the Soul Extraction system, which was one of the core gameplay mechanics for Acolyte.
 While it worked out of the box, originally the Extracted Souls where nothing but a "Clone" of the enemy as is. Including all components, behaviours, references, materials and meshes. This was a problem because it was extremely taxing on the system since RoR2 is already a CPU bound game.
@@ -99,9 +91,7 @@ To fix the main issue I created a lightweight, harmable entity that could be spa
 
 ### Trials & Rental Items
 
-<div className="doc_media">
 <ExpandableImage src="/docs/gif/Trials.gif" alt="Trials Gif" description="The Trials of N'kuhana"/>
-</div>
 
 The Trial stages while mainly worked by another team member at Dream Toaster, it's framework for managing the lifetime and logic of trials was my doing.
 
@@ -113,15 +103,11 @@ Rental Items where re-implemented utilizing the refactoring of the Inventory tha
 
 The Ritual Gong was also my doing, it was salvaged from an old version of the "Wake Event", I modified it to resemble more of a gong and implemented it's function within the DLC.
 
-<div className="doc_media">
 <ExpandableImage src="/docs/img/RitualGong.png" alt="Ritual Gong" description="The Ritual Gong as it appears in Lurid Bascilica"/>
-</div>
 
 ### Stygian Elite
 
-<div className="doc_media">
 <ExpandableImage src="/docs/gif/Stygian.gif" alt="Stygian Gif" description="A Stygian Elder Lemurian with its Ghostly Lemurian minions"/>
-</div>
 
 The new Elite in the DLC was the Stygian Elite, which was a new elite type that could resurrect both fallen enemies and fallen players to aid in the fight.
 
@@ -129,9 +115,7 @@ Most of the behaviour was already implemented and instead I had to rewrite it to
 
 ### Teleporter Catastrophes
 
-<div className="doc_media">
 <ExpandableImage src="/docs/gif/Catastrophe.gif" alt="Catastrophe Gif" description="[WARNING] Disaster Is Imminent..."/>
-</div>
 
 The concept of Teleporter Catastrophes came about as a pivot from an old cut gameplay mechanic from the DLC, as a result I was tasked on implementing the system.
 

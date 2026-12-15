@@ -4,8 +4,20 @@ sidebar_position: 3
 ---
 import '@site/docs/docs_styles.css';
 import ExpandableImage from '@site/src/components/ExpandableImage';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import ImageGallery from "react-image-gallery";
 import "react-image-gallery/styles/image-gallery.css"
+import "react-image-gallery/styles/image-gallery.css"
+export const VariantGallery = () => {
+  const baseUrl = useBaseUrl;
+
+  const items = Array.from({ length: 11 }, (_, index) => {
+    const src = baseUrl(`/docs/img/mods/vapi_gallery/VAPI_Showcase_${index + 1}.png`);
+    return { original: src, thumbnail: src };
+  });
+
+  return <ImageGallery items={items} />;
+};
 
 # Risk of Rain 2 Mods
 
@@ -47,9 +59,7 @@ As a result, this showcase will cover my best work as a Risk of Rain 2 Mod Devel
 
 VarianceAPI is a modding framework for Risk of Rain 2 that allows the development of "Monster Variants" for the game, these Variants can have unique visuals, behaviours, stats, abilities and more. VarianceAPI was the merging of two separate mods, one of which was mine and the other I got the rights to maintain.
 
-<div className="doc_media">
 <ExpandableImage src="/docs/img/mods/VarianceAPI.png" alt="VarianceAPI Banner" description="VarianceAPI's banner on Thunderstore, featuring some Monster Variants"/>
-</div>
 
 The API itself has complete nullability support utilizing both nullable value and nullable reference types. Alongside a robust networking system that allows variants to be spawned, synced, and even "combined" if the player is unlucky enough.
 
@@ -57,9 +67,7 @@ A mod can add a Pack of Variants, which is used for networking management and ha
 
 Since it's 3.0.0 release, the API has been used by other mod developers to include even more variety to the game, a list of these other mods can be found
 
-<div className="doc_video">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/qoddsmPmYzo?si=V7yxPb_wjb6QKhVN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
 
 #### Lessons Learned
 
@@ -67,14 +75,7 @@ Since it's 3.0.0 release, the API has been used by other mod developers to inclu
 * Expose an API to other developers as cleanly as possible
 * Documentation of code with examples.
 
-<div className="doc_media">
-<ImageGallery
-  items={Array.from({ length: 11 }, (_, index) => {
-    const src = `/docs/img/mods/vapi_gallery/VAPI_Showcase_${index + 1}.png`;
-    return { original: src, thumbnail: src };
-  })}
-/>
-</div>
+<VariantGallery/>
 
 ### Starstorm 2
 
@@ -93,9 +94,7 @@ Since it's 3.0.0 release, the API has been used by other mod developers to inclu
 
 Starstorm 2 is a "sequel" to the original Starstorm mod for Risk of Rain (2013). It is the most downloaded mod on Thunderstore (4.1M downloads, barring API/Framework mods). The mod is a general content addition including new playable characters, items, stages, enemies and more.
 
-<div className="doc_media">
 <ExpandableImage src="/docs/img/mods/Starstorm2Icon.png" alt="Starstorm 2 Icon" description="Starstorm 2's icon on Thunderstore"/>
-</div>
 
 It's been in development since before 2021, I joined the team working on it around the middle of 2021, and have been working on it since then. Most of my contributions are related to maintaining the project's various frameworks, debugging and troubleshooting issues during development.
 
@@ -132,9 +131,7 @@ Most of my work on Risk of Rain 2 Mods has been related to Frameworks and Editor
 
 MoonstormSharedUtils is a "Content Loading" framework for Risk of Rain 2, utilizing the power of the Unity Editor to develop new content for the game and loading said content asynchronously alongside the game. Starstorm 2 and VarianceAPI utilizes this API internally.
 
-<div className="doc_media">
 <ExpandableImage src="/docs/img/mods/MSUIcon.png" alt="MoonstormSharedUtils Icon" description="MoonstormSharedUtils's icon on Thunderstore"/>
-</div>
 
 This API came about as i was working on a secondary mod and found myself reimplementing a lot of existing framework code on Starstorm 2. So I decided to create a separate shared library to avoid duplicating code across projects (Ergo the name "MoonstormSharedUtils").
 
@@ -161,9 +158,7 @@ MSU now is an esteemed API, while not widely used it is considered a pretty soli
 
 The Risk of Rain 2 Editor Kit (abbreviated as RoR2EditorKit) is an Editor package utilized to add new tools and features to the Unity Editor for the development of Risk of Rain 2 Mods.
 
-<div className="doc_media">
 <ExpandableImage src="/docs/img/mods/R2EKIcon.png" alt="RoR2EditorKit Icon" description="RoR2EditorKit's icon"/>
-</div>
 
 Some of the key features RoR2EditorKit provides are:
 
@@ -191,9 +186,7 @@ Some of the key features RoR2EditorKit provides are:
 
 The RoR2API (R2API) is the main modding framework for Risk of Rain 2, utilized by all mods universally for the game. It provides common access points, extensions and features to make modding easier.
 
-<div className="doc_media">
 <ExpandableImage src="/docs/img/mods/R2APIIcon.png" alt="R2API Icon" description="R2API's icon on Thunderstore"/>
-</div>
 
 R2API is split into different submodules, the following submodules where created and maintained by me:
 
