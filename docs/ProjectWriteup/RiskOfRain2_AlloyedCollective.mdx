@@ -1,0 +1,127 @@
+---
+title: "Risk of Rain 2: Alloyed Collective"
+sidebar_position: 1
+---
+import '@site/docs/docs_styles.css';
+import ExpandableImage from '@site/src/components/ExpandableImage';
+
+# Risk of Rain 2: Alloyed Collective
+| Studio | Role | Engine | Dates |
+|--|--|--|--|
+| Dream Toaster LLC | Gameplay System Engineer | Unity | 2024 - 2025 |
+
+<button onClick={() => window.open('https://store.steampowered.com/app/2781620/Risk_of_Rain_2_Alloyed_Collective/', '_blank')}>
+  Alloyed Collective on Steam
+</button>
+
+## About
+
+Risk of Rain 2: Alloyed Collective is the Third DLC developed for the game, the main development house working on it was Dream Toaster, which I was part of its team. Alloyed Collective had pivotal importance for the franchise as it was new content release after the release of Seekers of the Storm.
+
+After my most important contributions to the Memory Optimization update where completed, I was onboarded into the team working on Alloyed Collective with the goal of helping development of the Final Boss, Level Design elements and other parts of the DLC's creation.
+
+## My Role
+
+* Gameplay System Engineer
+
+Unlike Memory Management which involved a lot of rewriting existing code, Alloyed Collective focused more on creating new code pieces to make new gameplay segments. Of these the most important ones being the real final boss the "Solus Heart", and a new mobility interactable called the Ziprail.
+
+## Feats
+
+### Solus Heart
+
+Probably my biggest contribution was the amount of work I did on the DLC's true final boss, the "Solus Heart". I got onboarded to work on this alongside Dream Toaster's CEO, Tyler Tomaseski.
+
+Part of the things I created was a framework for executing Combos, each character in Risk of Rain 2 has skills and unlike most characters, the skills for Solus Heart where different attacks it would execute in sequence.
+
+<div className="image-row">
+<ExpandableImage src="/docs/img/SolusHeart.jpg" alt="Solus Heart as he appears in the Logbook"/>
+<ExpandableImage src="/docs/img/SolusHeartCombos.png" alt="Inspector view of Combos" description="Inspector view for one of Solus Heart's Combos, each EntityState is executed in sequence until they're all executed."/>
+</div>
+
+Alongside the Combo system, I helped creating the visuals and behaviours of Solus Heart's Teleport and Projectile attacks. The idea behind destroying projectiles to deal damage to the boss was something I suggested to the team trying to solve the boss fight for melee characters.
+
+I also helped setting up the initial intro for Solus Heart, as the interactable you use to get to the top of the arena was one I created for the DLC. Alongside the ability to kill or spare the boss.
+
+Here's a gameplay video of myself fighting Solus Heart with some basic text commentary covering things I worked on.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rSGobqFxMRc?si=hWWJSLiqTyrP5Bgc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+### Neural Sanctum
+
+Due to being so involved on the development of Solus Heart, I also worked on the development of it's stage called "Neural Sanctum"
+
+I helped on the development of it's intricate Grid system, which allowed the boss to move sections of the arena to it's whim to sell the idea that the Solus Heart had total control of the playing field.
+
+Part of the things i did included the Death Sequence where the literal stack of grids gets destroyed and the general movement of the grid pieces.
+
+<ExpandableImage src="/docs/img/NeuralSanctum.png" alt="Neural Sanctum"/>
+
+### Ziprail
+
+One of the first things I did when I was onboarded into Alloyed Collective, the Ziprails where a new type of mobility interactable that allowed players to "Ride" and become an energy sphere traversing thru a set path.
+
+<ExpandableImage src="/docs/img/JTorresZiplinePitch.png" alt="Zipline Pitch" description='Ziprail Pitch created by Co-Developer Jason Torres'/>
+
+The game already had a similar interactable already called the "Zipline", spawned by the Eccentric Vase equipment. However, we wanted to hit some different criteria and feel for these new traversal options in stages:
+
+1. Ziprails are not a straight line, they can go from point A -> B -> C.
+2. Ziprails can be curved.
+3. Players are able to enter the Ziprail at any point of it's length.
+4. Ziprails can be exited from at any point of it's legnth.
+5. We wanted a distinct feel for using them, making their debut on a stage that needed a different form of traversal due to it's size.
+
+<div className="image-row">
+<ExpandableImage src="/docs/img/JTorresZiplineSection1.png" alt="Ziprail locations 1" description='Initial pitch positions for Ziprails in Conduit Canyon, Courtesy of Co-Developer Jason Torres'/>
+<ExpandableImage src="/docs/img/JTorresZiplineSection2.png" alt="Ziprail locations 2" description='Initial pitch positions for Ziprails in Conduit Canyon, Courtesy of Co-Developer Jason Torres'/>
+</div>
+
+In short, we wanted to capture the feeling of "Grinding on a Rail" in games like Tony Hawk's Pro Skater, or Rail Grinding sections on Sonic Adventure 2.
+The process of creating the Ziprail was a difficult one as it was my first time handling complex Vector concepts such as BezierCurve3. By the end the Ziprails had a unique Inspector that allowed the baking of Colliders for interacting with it, Visuals such as a Line Renderer and placement of VFX prefabs on each of the Bezier Curve nodes.
+
+The baking process ended up smart enough to utilize long capsules to cover relatively straight segments, and placed new capsules along curves, with special settings to tweak the "Angle Tolerance" and the Collider Radius. Here's an example of a Ziprail inside the Conduit Canyon's stage.
+
+<ExpandableImage src="/docs/img/ConduitCanyonZiprail.png" alt="Ziprail in Conduit Canyon with it's Colliders and Inspector visible"/>
+
+The Ziprails became a fan favorite for the contractor once they where properly implemented, I was congratulated for their gameplay feel and mechanics.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/LOG6rF2ILBg?si=93Tvi8vqdlh5Os2A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Ziprails where later implemented in the following stages:
+
+* Conduit Canyon, their Debut.
+* Solutional Haunt, on the Boss Arena.
+* Computational Exchange, for general mobility and reaching places.
+* Neural Sanctum, for the interlude before the fight.
+
+### Artifact of Prestige
+
+For some context, Artifacts are modifiers for a play session that can be toggled, I Co-Developed the Artifact of Prestige, a returning artifact from Risk of Rain Returns, which allows the player to permanently increase the difficulty of Teleporters.
+
+My main work on the Artifact included the In-World UI to tell the player how many times they've increased the difficulty of teleporters, and the implementation for unlocking said Artifact. Careful implementation was done for the In-World UI to match the color and style of the Artifact in Risk of Rain Returns
+
+<ExpandableImage src="/docs/img/PrestigeTeleporter.png" alt="Prestige Ingame showing 4 stacks of Shrines of the Mountain"/>
+
+Particularly interesting was handling the unlock requirement for the Artifact, since the Artifact Reliquary stage enables the Artifact, and said stage does not have a Teleporter, it's effects couldnt be felt while unlocking the Artifact.
+
+I fixed this by introducing a Boss Rush element to the trial, each time you progressed on the Trial a new boss would show up, stronger than the last one.
+
+Here's a video showcasing the Artifact in-game.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Fx2QE-6fn94?si=oMDxBAI3b_IWmqd9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+### Minor Feats
+
+* Implemented new Item and Equipment Display on Characters for the 18 new pickups.
+* Generalized Data Entry in the form of Credits.
+* Closed a total of 250 JIRA Tickets
+
+## Lessons Learned
+
+* Creating Gameplay Sequences.
+* Creating Game-Changing gameplay elements.
+* Working as a Team
+
+## Special Thanks
+
+Thanks to Jason Torres for lending me his Pitches for Ziprails in Conduit Canyon

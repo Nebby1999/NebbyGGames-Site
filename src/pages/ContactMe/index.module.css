@@ -1,0 +1,10 @@
+.contactMe {
+  width: 75%;
+  margin: 25px auto;
+}
+
+@media (max-width: 600px) {
+  .contactMe {
+    width: 90%;
+  }
+}

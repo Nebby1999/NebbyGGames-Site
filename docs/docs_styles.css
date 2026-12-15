@@ -1,0 +1,141 @@
+h1 
+{
+    font-weight: 750;
+    font-style: normal;
+    text-align: center;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h2 
+{
+    font-weight: 650;
+    font-style: normal;
+    text-align: center;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+article button {
+  display: flex;
+  margin-inline: auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  margin-top: 5px;
+  padding: 5px 10px;
+  border-width: 5px;
+  border-color: var(--ifm-color-primary-light);
+  background-color: var(--ifm-color-primary-lightest);
+  color: rgb(255, 255, 255);
+  transition: border-color 0.5s, background-color 0.5s;
+}
+
+article button:hover
+{
+  background-color: var(--ifm-color-primary);
+}
+
+[data-theme='dark'] article button
+{
+    border-color: var(--ifm-color-primary-dark);
+    background-color: var(--ifm-color-primary-darkest);
+    color: black;
+}
+
+[data-theme='dark'] article button:hover
+{
+    background-color: var(--ifm-color-primary);
+}
+
+article button p
+{
+  margin-block: 0.5em;
+  text-align: center;
+  font-family: inherit;
+  font-weight: 700;
+}
+
+table
+{
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+h2:has(+ table)
+{
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+}
+
+header + p > strong
+{
+    display: block;
+    text-align: center;
+}
+
+.div_carousel-main
+{
+  width: auto;
+  margin: auto;
+}
+
+.doc_row
+{
+    display: flex;
+    flex-direction: row;
+}
+
+iframe
+{
+    display: block;
+    margin-inline: auto;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 10px;
+
+    @media screen and (max-width: 600px)
+    {    
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+.image-row {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 16px;
+}
+
+.image-row > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.image-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .image-gallery .image-gallery-icon {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .image-gallery:hover .image-gallery-icon,
+  .image-gallery:focus-within .image-gallery-icon {
+    opacity: 1;
+  }
+}
