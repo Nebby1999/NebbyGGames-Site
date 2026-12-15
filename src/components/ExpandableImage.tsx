@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import useBaseUrl from "@docusaurus/useBaseUrl";
 import styles from './ExpandableImage.module.css';
 
 type ExpandableImageProps = {
@@ -17,6 +18,7 @@ export default function ExpandableImage({
   height = null,
 }: ExpandableImageProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const resolvedSrc = useBaseUrl(src);
 
   // Use description if provided, otherwise fall back to alt text
   const displayDescription = description || alt;
@@ -50,7 +52,7 @@ export default function ExpandableImage({
       >
         <img
           className={styles.thumbnail}
-          src={src}
+          src={resolvedSrc}
           alt={alt}
           onClick={() => setIsOpen(true)}
           style={
@@ -82,7 +84,7 @@ export default function ExpandableImage({
           {/* Full-size image */}
           <img
             className={styles.fullImage}
-            src={src}
+            src={resolvedSrc}
             alt={alt}
           />
 

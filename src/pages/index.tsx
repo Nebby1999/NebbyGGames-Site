@@ -2,6 +2,7 @@ import type {ReactNode} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import Homepage from "@site/src/pages/Homepage/homepage.mdx";
@@ -45,13 +46,14 @@ function HomepageHeader() {
 
 function HomepageContent()
 {
+  const portraitUrl = useBaseUrl('/img/NebbyGuerrero.jpg');
   return(
       <main>
         <div className={styles.aboutMe}>
           <div>
             <Homepage/>
           </div>
-          <img src='img/NebbyGuerrero.jpg' className={styles.portrait}/>
+          <img src={portraitUrl} className={styles.portrait}/>
         </div>
         <div className={styles.shippedTitles}>
           <h1>Shipped Titles</h1>

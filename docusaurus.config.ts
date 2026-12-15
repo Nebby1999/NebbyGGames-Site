@@ -18,7 +18,7 @@ const config: Config = {
   url: 'https://nebbyguerrerogames.com',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  baseUrl: '/NebbyGGames-Site/',
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'Nebby1999', // Usually your GitHub org/user name.

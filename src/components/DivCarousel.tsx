@@ -1,6 +1,7 @@
 import React from "react";
 import Slider from "react-slick";
 import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
@@ -80,6 +81,7 @@ export default function DivCaroussel({
     data,
 }: DivCarouselProps)
 {
+    const resolveImageUrl = useBaseUrl;
     const settings = {
         dots: true,
         dotsClass: `slick-dots ${styles.dots}`,
@@ -105,7 +107,7 @@ export default function DivCaroussel({
                                 <div className={styles.text}>
                                     <MarkdownDescription source={item.markdownSource} />
                                 </div>
-                                <img className={styles.image} src={item.imgSource} alt={item.title}/>
+                                <img className={styles.image} src={resolveImageUrl(item.imgSource)} alt={item.title}/>
                                 <Link className={`button button--secondary button--lg ${styles.readMoreLink}`} to={"docs/ProjectWriteup/" + item.hyperlink}>Read More</Link>
                             </article>
                         </div>

@@ -5,7 +5,19 @@ sidebar_position: 0
 import '@site/docs/docs_styles.css';
 import ExpandableImage from '@site/src/components/ExpandableImage';
 import ImageGallery from "react-image-gallery";
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import "react-image-gallery/styles/image-gallery.css"
+export const HexItemGallery = () => {
+  const baseUrl = useBaseUrl;
+
+  const items = Array.from({ length: 14 }, (_, index) => {
+    const src = baseUrl(`/docs/img/hexes/HexItemGallery_${index + 1}.png`);
+    return { original: src, thumbnail: src };
+  });
+
+  return <ImageGallery items={items} />;
+};
+
 
 # Risk of Rain 2: Hallowed Concepts
 
@@ -48,14 +60,7 @@ I had direct involvement on each of the hexes, while some of them had the work o
 
 Below's a gallery with information on each of the hexes, if you want to look at them one by one.
 
-<div className="doc_media">
-<ImageGallery
-  items={Array.from({ length: 14 }, (_, index) => {
-    const src = `/docs/img/hexes/HexItemGallery_${index + 1}.png`;
-    return { original: src, thumbnail: src };
-  })}
-/>
-</div>
+<HexItemGallery/>
 
 Thankfully, the concepts of random objectives did not go to waste, as that idea was used in another thing I developed.
 
