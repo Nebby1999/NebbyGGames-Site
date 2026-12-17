@@ -62,6 +62,13 @@ const config: Config = {
   ],
 
   themeConfig: {
+    metadata: [
+    { name: 'description', content: 'Unity Tools Developer & System Designer' },
+    { name: 'og:title', content: "Nebby Guerrero Games" },
+    { name: 'og:description', content: 'Unity Tools Developer & System Designer' },
+    { name: 'og:image', content: '/img/NebbyGuerrero.jpg' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+  ],
     // Replace with your project's social card
     image: 'img/docusaurus-social-card.jpg',
     colorMode: {
