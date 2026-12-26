@@ -15,7 +15,7 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://nebbyguerrerogames.com',
+  url: 'https://nebby1999.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/NebbyGGames-Site/',
@@ -66,11 +66,10 @@ const config: Config = {
     { name: 'description', content: 'Unity Tools Developer & System Designer' },
     { name: 'og:title', content: "Nebby Guerrero Games" },
     { name: 'og:description', content: 'Unity Tools Developer & System Designer' },
-    { name: 'og:image', content: '/img/NebbyGuerrero.jpg' },
     { name: 'twitter:card', content: 'summary_large_image' },
   ],
     // Replace with your project's social card
-    image: 'img/docusaurus-social-card.jpg',
+    image: 'img/NebbyGuerrero.jpg',
     colorMode: {
       respectPrefersColorScheme: true,
     },
