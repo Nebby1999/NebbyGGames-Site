@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunknebbyguerrerogames=self.webpackChunknebbyguerrerogames||[]).push([["1668"],{6569(e,r,s){s.r(r),s.d(r,{default:()=>l});var a=s(4848);s(6540);var u=s(4164),n=s(4308),c=s(8287),t=s(2831),b=s(1085);function l(e){return(0,a.jsx)(n.e3,{className:(0,u.A)(c.G.wrapper.docsPages),children:(0,a.jsx)(b.A,{children:(0,t.v)(e.route.routes)})})}}}]);
