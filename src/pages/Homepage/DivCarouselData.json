@@ -1,0 +1,23 @@
+{
+    "data": 
+    [
+        {
+            "title": "Hallowed Concepts",
+            "imgSource": "/img/HallowedConceptsHeader.jpg",
+            "markdownSource": "@site/src/pages/Homepage/CarouselMarkdown/HallowedConcepts.mdx",
+            "hyperlink": "RiskOfRain2_HallowedConcepts"
+        },
+        {
+            "title": "Alloyed Collective",
+            "imgSource": "/img/AlloyedCollectiveHeader.jpg",
+            "markdownSource": "@site/src/pages/Homepage/CarouselMarkdown/AlloyedCollective.mdx",
+            "hyperlink": "RiskOfRain2_AlloyedCollective"
+        },
+        {
+            "title": "Memory Optimization Update",
+            "imgSource": "/img/RoR2Header.jpg",
+            "markdownSource": "@site/src/pages/Homepage/CarouselMarkdown/MemoryOptimization.mdx",
+            "hyperlink": "RiskOfRain2_MemoryOptimization"
+        }
+    ]
+}
